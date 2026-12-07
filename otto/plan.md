@@ -1,12 +1,12 @@
-# Otto plan, week of 2026-11-30 (@trumpsaidtoday)
+# Otto plan, week of 2026-12-07 (@trumpsaidtoday)
 
-Source: otto/report.md (10 posts, median 111.5 views). No otto/outliers.md, so no competitor input this week.
+Source: otto/report.md (10 posts, median 111.5 views). Report looks unchanged from last week. No otto/outliers.md, so no competitor input.
 
 ## (a) What won
 - Only sticker has 3+ posts (6): median 56.5 views, 0.72x avg outlier. Weakest so far.
 - Still testing (under 3 posts): poll 2 posts, median 244 views, 2.19x; photo 1 post, 214 views, 1.92x; transcript 1 post, 20 views, 0.18x.
 - Poll and photo look promising (about 4x sticker's median) but the sample is far too small to trust.
-- Account median fell from 149 to 111.5 views this week.
+- Report has no new posts since last week, so check that tagging and stats refresh still run.
 
 ## (b) Next week's mix
 - About 60% poll and photo (alternate), about 40% sticker and transcript so every style reaches 3 posts.
