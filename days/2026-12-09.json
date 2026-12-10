@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-09",
+  "intro_say": "Trump's day, in five quotes. Let's go!",
+  "outro_say": "Love it or hate it, every post from today is linked in the caption. Follow for tomorrow's quotes!",
+  "photo": {"query": "White House north facade", "match": "White House"},
+  "quotes": [
+    {
+      "topic": "ON THE FEDERAL RESERVE",
+      "emoji": "🏦",
+      "where": "Truth Social post",
+      "quote": "They’ve got the Inflation “yips,” and don’t realize that SUCCESS does not cause Inflation, STUPIDITY does.",
+      "intro_say": "On the Federal Reserve and inflation.",
+      "sfx": "boing",
+      "sources": ["https://www.trumpstruth.org/statuses/43919"],
+      "highlight": "STUPIDITY does",
+      "game": {"type": "blank", "blank": "STUPIDITY", "options": ["TARIFFS", "STUPIDITY", "SPENDING"], "answer": 1}
+    },
+    {
+      "topic": "ON THE WAR WITH IRAN",
+      "emoji": "🌍",
+      "where": "Truth Social post",
+      "quote": "We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit.",
+      "intro_say": "On the war with Iran.",
+      "sfx": "ding",
+      "sources": ["https://www.trumpstruth.org/statuses/43920"],
+      "highlight": "winning the war with Iran"
+    },
+    {
+      "topic": "ON HIS APPROVAL RATING",
+      "emoji": "📊",
+      "where": "Truth Social post",
+      "quote": "“99% APPROVAL RATING IN THE REPUBLICAN PARTY!” Thank you.",
+      "quote_say": "Ninety nine percent approval rating in the Republican Party! Thank you.",
+      "intro_say": "On his standing in the Republican Party.",
+      "sfx": "cheer",
+      "sources": ["https://www.trumpstruth.org/statuses/43918"],
+      "game": {"type": "number", "blank": "99%", "blank_say": "ninety nine percent", "options": ["72%", "99%", "85%"], "answer": 1}
+    },
+    {
+      "topic": "ON COUNTRIES WE SUPPORT",
+      "emoji": "✒️",
+      "where": "Truth Social post",
+      "quote": "With one swipe of my pen, ending their dependency on us, they would be elite no longer.",
+      "intro_say": "On other countries and U.S. interest rates.",
+      "sfx": "stamp",
+      "sources": ["https://www.trumpstruth.org/statuses/43919"],
+      "highlight": "one swipe of my pen"
+    },
+    {
+      "topic": "ON THE FED AND THE ECONOMY",
+      "emoji": "📉",
+      "where": "Truth Social post",
+      "quote": "Instead, the Fed says, “The Economy is really strong, let’s kill it.”",
+      "intro_say": "On what he says the Fed is doing.",
+      "sfx": "drumroll",
+      "sources": ["https://www.trumpstruth.org/statuses/43919"],
+      "game": {"type": "blank", "blank": "kill it", "options": ["slow it", "kill it", "tax it"], "answer": 1}
+    }
+  ],
+  "day_log": {
+    "speeches": [
+      {"title": "Truth Social post on the Federal Reserve", "transcript": "trumpstruth.org/statuses/43919", "video": ""},
+      {"title": "Truth Social post on Iran", "transcript": "trumpstruth.org/statuses/43920", "video": ""},
+      {"title": "Truth Social post, approval rating", "transcript": "trumpstruth.org/statuses/43918", "video": ""}
+    ]
+  }
+}
