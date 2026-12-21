@@ -5,7 +5,7 @@
 | Style | Posts | Median views | Avg outlier | Eng. rate | Shares | Saves |
 |---|---|---|---|---|---|---|
 | poll | 3 | 225 | 2.97x | 0.0% | 0 | 0 |
-| photo | 2 | 111 | 1.97x | 0.3% | 0 | 1 |
+| photo | 2 | 112.5 | 1.99x | 0.3% | 0 | 1 |
 | sticker | 6 | 56.5 | 1.43x | 0.0% | 0 | 2 |
 | transcript | 1 | 20 | 0.35x | 0.0% | 0 | 0 |
 

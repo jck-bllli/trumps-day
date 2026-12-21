@@ -13,8 +13,8 @@
   {
    "style": "photo",
    "posts": 2,
-   "median_views": 111.0,
-   "avg_outlier": 1.97,
+   "median_views": 112.5,
+   "avg_outlier": 1.99,
    "median_eng_rate": 0.00255,
    "shares": 0,
    "saves": 1
@@ -209,14 +209,14 @@
    "style": "photo",
    "permalink": "https://www.instagram.com/reel/DgzNq_Vh0ju/",
    "posted_at": "2026-12-11T07:40:31Z",
-   "views": 8,
-   "reach": 8,
+   "views": 11,
+   "reach": 9,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "outlier": 0.14,
+   "outlier": 0.19,
    "eng_rate": 0.0
   }
  ]
