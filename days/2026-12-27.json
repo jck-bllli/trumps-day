@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-27",
+  "intro_say": "Trump's day, in four quotes. Let's go!",
+  "outro_say": "Love it or hate it, every post from today is linked in the caption. Follow for tomorrow's quotes!",
+  "photo": {
+    "query": "White House north facade",
+    "match": "White House"
+  },
+  "quotes": [
+    {
+      "topic": "ON THE FEDERAL RESERVE",
+      "emoji": "🏦",
+      "where": "Truth Social post",
+      "quote": "The Federal Reserve, not China, Russia, or anyone else, is our Country’s biggest and most dangerous enemy.",
+      "intro_say": "On who he calls the country's most dangerous enemy.",
+      "sfx": "boing",
+      "sources": ["https://www.trumpstruth.org/statuses/44093"],
+      "highlight": "most dangerous enemy",
+      "game": {"type": "blank", "blank": "Federal Reserve", "options": ["United Nations", "World Bank", "Federal Reserve"], "answer": 2}
+    },
+    {
+      "topic": "ON A CHINA EXPORT BILL",
+      "emoji": "🖊️",
+      "where": "Truth Social post",
+      "quote": "I was the lone voice into the wind, and now I am the lone voice of reason in the exact opposite direction.",
+      "intro_say": "On a bill about export controls and China.",
+      "sfx": "drumroll",
+      "sources": ["https://www.trumpstruth.org/statuses/44092"],
+      "highlight": "lone voice of reason"
+    },
+    {
+      "topic": "ON IRAN'S NUCLEAR PROGRAM",
+      "emoji": "☢️",
+      "where": "Truth Social post",
+      "quote": "Iran says that their Nuclear Activity is “stronger than before.” What is that all about?",
+      "intro_say": "On Iran's nuclear activity.",
+      "sfx": "ding",
+      "sources": ["https://www.trumpstruth.org/statuses/44089"],
+      "game": {"type": "blank", "blank": "stronger than before", "options": ["stronger than before", "back on track", "gone for good"], "answer": 0}
+    },
+    {
+      "topic": "ON GETTING THROUGH IT",
+      "emoji": "💪",
+      "where": "Truth Social post",
+      "quote": "That’s the way it is, but somehow, I’ll find a way for America to get through it — I always do!",
+      "intro_say": "And on how the country will handle the fallout from that bill.",
+      "sfx": "cheer",
+      "sources": ["https://www.trumpstruth.org/statuses/44092"],
+      "highlight": "I always do"
+    }
+  ],
+  "day_log": {
+    "speeches": [
+      {"title": "Truth Social post on interest rates and the Federal Reserve", "transcript": "trumpstruth.org/statuses/44093", "video": ""},
+      {"title": "Truth Social post on the Export Controls Modernization Act", "transcript": "trumpstruth.org/statuses/44092", "video": ""},
+      {"title": "Truth Social post on Iran's nuclear activity", "transcript": "trumpstruth.org/statuses/44089", "video": ""}
+    ]
+  }
+}
