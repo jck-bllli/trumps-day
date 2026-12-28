@@ -1,6 +1,6 @@
-# Otto plan, week of 2026-12-21 (@trumpsaidtoday)
+# Otto plan, week of 2026-12-28 (@trumpsaidtoday)
 
-Source: otto/report.md (12 posts, median 56.5 views). No otto/outliers.md, so no competitor input.
+Source: otto/report.md, last committed 2026-12-21 and unchanged since (stats may be stale). No otto/outliers.md, so no competitor input.
 
 ## (a) What won
 - Poll leads: 3 posts, median 225 views, 2.97x avg outlier. Top two posts overall are polls (4.65x, 3.98x).
